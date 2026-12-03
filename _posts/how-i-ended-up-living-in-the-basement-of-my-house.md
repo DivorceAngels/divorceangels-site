@@ -3,9 +3,11 @@ title: "How I ended up living in the basement of my house…."
 date: "2016-04-29"
 category: "Co-Parenting"
 cover_image: "https://images.unsplash.com/photo-1528892952291-009c663ce843?w=800&q=80&fit=crop"
-excerpt: "My wife and I were married for 14 years. We were happy in the beginning but kids and life got in the way and unfortunately we just couldn’t keep it together. We tried though. We went for therapy and t"
+excerpt: "Many lawyers advise not moving out before a separation agreement is in place. Sam shares what it was like living in his own basement during his divorce."
 slug: "how-i-ended-up-living-in-the-basement-of-my-house"
 ---
+
+<div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Moving out before you have a separation agreement can affect your position, including on custody and the home, which is why many lawyers advise staying until terms are agreed. The rules vary by where you live, so check with your own lawyer. That can mean living under one roof with your ex for a while. Sam shares how he handled living in his basement, and how he stayed calm for his kids.</p></div>
 
 My wife and I were married for 14 years. We were happy in the beginning but kids and life got in the way and unfortunately we just couldn’t keep it together.
 
@@ -34,3 +36,10 @@ I now have my own place and have my children living with me every other week. Th
 &nbsp;
 
 Sam
+
+<h3>Related stories</h3>
+<ul>
+<li><a href="/ex-calls-police/">When your ex calls the police on you!</a></li>
+<li><a href="/were-getting-divorced-i-guess-we-have-to-sell-the-house-but-i-really-want-to-stay-here/">We’re getting divorced. I guess we have to sell the house… but I really want to stay here!</a></li>
+<li><a href="/10-tips-dealing-limbo-separation-divorce/">10 Tips for Dealing with the Limbo of Separation and Divorce</a></li>
+</ul>

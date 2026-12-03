@@ -3,9 +3,11 @@ title: "Do I regret having an affair? Not really."
 date: "2017-06-09"
 category: "Life After"
 cover_image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80&fit=crop"
-excerpt: "I had an affair. I was deceitful, I was awful and I am not proud of my behaviour. I didn’t mean for it to happen - but I always knew that it was a possibility. And if he is really honest with himself,"
+excerpt: "Cathy had an affair after years of feeling alone in her marriage. Here is her honest account of why she doesn't regret it."
 slug: "regret-affair-not-really"
 ---
+
+<div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Cathy had an affair after years of feeling alone in her marriage, and says it showed her what was missing and gave her the strength to leave. It is one person's honest view. Whichever side of an affair you are on, the mix of guilt, relief and grief that can follow is something many people share.</p></div>
 
 I had an affair.
 
@@ -38,3 +40,10 @@ My husband of course acted surprised by all this.  He was “shocked” that I 
 I am no longer with Richard and am happily divorced.  Do I regret my affair? Not really. People do not have affairs if they are in fulfilling relationships and I am going to find a fulfilling relationship because I deserve it!
 
 Cathy, 55
+
+<h3>Related stories</h3>
+<ul>
+<li><a href="/affair-dont-judge/">I Had An Affair -- Don't Judge!</a></li>
+<li><a href="/embarrassment-felt-wifes-affair/">The Embarrassment I Felt After My Wife's Affair</a></li>
+<li><a href="/was-this-the-beginning-of-an-emotional-affair-nudies-and-late-night-texting-how-it-almost-ended-my-marriage/">Was this the beginning of an Emotional Affair? Nudies and late night texting....how it almost ended my marriage.</a></li>
+</ul>

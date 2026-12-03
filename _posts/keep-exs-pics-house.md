@@ -3,9 +3,11 @@ title: "Why I Keep My Ex’s Pics In The House"
 date: "2017-04-03"
 category: "Co-Parenting"
 cover_image: "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&fit=crop"
-excerpt: "It was several Aprils ago when my ex husband moved out of our home. Gone were his belongings and some furniture, and him, but what remained were family and my ex’s pics on the wall, in frame on tables"
+excerpt: "Should you take down family photos after a divorce? Heather explains why she kept her ex's pictures up, and why there's no single right answer."
 slug: "keep-exs-pics-house"
 ---
+
+<div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">There is no rule that says you have to take down family photos after a divorce. For many children, those pictures are part of their story, and removing them can raise more questions than leaving them up. Heather explains why she kept hers, and why it's fine to put them away for a while if you need to.</p></div>
 
 It was several Aprils ago when my ex husband moved out of our home. Gone were his belongings and some furniture, and him, but what remained were family and my ex’s pics on the wall, in frame on tables.
 
@@ -29,6 +31,9 @@ Just because this worked for me, doesn’t mean that it’s right for everyone. 
 
 <em>Heather is the single mother of 2 kids. Prior to her writing on the topic of divorce, Heather founded and managed WordsByMom.com, a showcase of children’s book reviews. Heather’s work received much media attention and she was featured on many Canadian and American television shows including Canada AM, The Marilyn Denis Show and Breakfast Television. Heather was also featured on many radio shows throughout North America and her writing has been published in many newspapers and magazines.</em>
 
-&nbsp;
-
-To reach all the resources for happy divorces, <a href="http://thedivorceangels.com/" target="_blank" rel="noopener">click here</a>
+<h3>Related stories</h3>
+<ul>
+<li><a href="/teenagers-chosen-move-live-dad/">My teenagers have chosen to move out and live with their Dad</a></li>
+<li><a href="/helping-my-girls-transition-from-my-house-to-my-exs/">Helping my girl's transition from my house to my ex's</a></li>
+<li><a href="/its-mothers-day-and-i-wont-have-my-children-with-me/">It's Mother's Day and I won't have my children with me!</a></li>
+</ul>

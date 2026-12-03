@@ -3,9 +3,11 @@ title: "Divorced and sad that my kids have chosen to live with their Dad"
 date: "2023-12-29"
 category: "Emotional"
 cover_image: "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&fit=crop"
-excerpt: "Going through a divorce is like riding an emotional rollercoaster. It's this crazy storm inside me, tearing apart what used to be a united front. I never saw myself in this mess, but here I am, dealin"
+excerpt: "When your kids choose to live with their dad, it can feel like rejection. One mom shares how she is learning to cope and stay close."
 slug: "divorced-and-sad-that-my-kids-have-chosen-to-live-with-their-dad"
 ---
+
+<div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">When your kids choose to live with their other parent, it can feel like rejection, but it is often about wanting fewer rules or an easier routine, not loving you less. Staying a steady, loving presence, without bitterness, keeps the door open. This mom shares how she is learning to cope.</p></div>
 
 <!-- wp:paragraph -->
 <p>Going through a divorce is like riding an emotional rollercoaster. It's this crazy storm inside me, tearing apart what used to be a united front. I never saw myself in this mess, but here I am, dealing with the fallout of a decision that flipped my life upside down. And what hurts the most isn't the marriage ending—it's the unexpected twist in my relationship with my kids.</p>
@@ -46,3 +48,10 @@ slug: "divorced-and-sad-that-my-kids-have-chosen-to-live-with-their-dad"
 <!-- wp:paragraph -->
 <p>For now, I'm holding onto the belief that a mom's bond with her kids is unbreakable. It can withstand even the craziest storms. Even though our paths might wander for a bit, I've got my fingers crossed that, someday, our hearts will find their way back to each other.</p>
 <!-- /wp:paragraph -->
+
+<h3>Related stories</h3>
+<ul>
+<li><a href="/teenagers-chosen-move-live-dad/">My teenagers have chosen to move out and live with their Dad</a></li>
+<li><a href="/helping-my-girls-transition-from-my-house-to-my-exs/">Helping my girl's transition from my house to my ex's</a></li>
+<li><a href="/mom-has-a-new-boyfriend-navigating-this-change-with-grace/">Mom Has a New Boyfriend: Navigating This Change With Grace</a></li>
+</ul>
