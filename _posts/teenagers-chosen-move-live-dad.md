@@ -41,6 +41,7 @@ Divorce Angels Comments: We have had an overwhelming response to this post and m
 
 <h3>Related stories</h3>
 <ul>
+<li><a href="/at-what-age-can-a-child-choose-which-parent-to-live-with/">At What Age Can a Child Choose Which Parent to Live With?</a></li>
 <li><a href="/divorced-and-sad-that-my-kids-have-chosen-to-live-with-their-dad/">Divorced and sad that my kids have chosen to live with their Dad</a></li>
 <li><a href="/helping-my-girls-transition-from-my-house-to-my-exs/">Helping my girl's transition from my house to my ex's</a></li>
 <li><a href="/its-mothers-day-and-i-wont-have-my-children-with-me/">It's Mother's Day and I won't have my children with me!</a></li>

@@ -51,6 +51,7 @@ slug: "divorced-and-sad-that-my-kids-have-chosen-to-live-with-their-dad"
 
 <h3>Related stories</h3>
 <ul>
+<li><a href="/at-what-age-can-a-child-choose-which-parent-to-live-with/">At What Age Can a Child Choose Which Parent to Live With?</a></li>
 <li><a href="/teenagers-chosen-move-live-dad/">My teenagers have chosen to move out and live with their Dad</a></li>
 <li><a href="/helping-my-girls-transition-from-my-house-to-my-exs/">Helping my girl's transition from my house to my ex's</a></li>
 <li><a href="/mom-has-a-new-boyfriend-navigating-this-change-with-grace/">Mom Has a New Boyfriend: Navigating This Change With Grace</a></li>
