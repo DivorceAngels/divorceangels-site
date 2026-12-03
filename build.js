@@ -139,6 +139,7 @@ const FOOTER = `<footer style="background:#4a7fa5;padding:48px 0 28px;">
         <div style="font-size:0.7rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:14px;">Community</div>
         <div style="display:flex;flex-direction:column;gap:10px;">
           <a href="https://www.facebook.com/groups/3705373593017325" target="_blank" style="font-size:0.85rem;color:rgba(255,255,255,0.6);">Facebook Group</a>
+          <a href="/the-divorce-angels-chat/" style="font-size:0.85rem;color:rgba(255,255,255,0.6);">Divorce Chat: Here for You Day or Night</a>
         </div>
       </div>
       <div>
