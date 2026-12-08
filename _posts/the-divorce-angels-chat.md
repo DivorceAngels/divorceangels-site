@@ -2,7 +2,7 @@
 title: "Free Divorce Chat: Here for You Day or Night"
 date: "2020-12-11"
 category: "Emotional"
-cover_image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80&fit=crop"
+cover_image: "https://thedivorceangels.com/hero-room.jpg"
 excerpt: "Need to talk? Chat privately and for free with Angel, any time of day or night, or join 51,000+ people in our divorce support community."
 slug: "the-divorce-angels-chat"
 hide_cover: true
