@@ -9,6 +9,8 @@ slug: "how-i-ended-up-living-in-the-basement-of-my-house"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Moving out before you have a separation agreement can affect your position, including on custody and the home, which is why many lawyers advise staying until terms are agreed. The rules vary by where you live, so check with your own lawyer. That can mean living under one roof with your ex for a while. Sam shares how he handled living in his basement, and how he stayed calm for his kids.</p></div>
 
+<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+
 My wife and I were married for 14 years. We were happy in the beginning but kids and life got in the way and unfortunately we just couldn’t keep it together.
 
 We tried though. We went for therapy and tried to rekindle the fire that had died. We had date nights and vacations but in the end we just couldn’t make it work.

@@ -9,6 +9,8 @@ slug: "at-what-age-can-a-child-choose-which-parent-to-live-with"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">In most places there is no age at which a child simply gets to choose. Children have a voice, not a vote: courts listen to them, and the older and more mature they are, the more their views count. Georgia is the main exception, where a child of 14 can choose, subject to a judge's approval. In practice, once a teenager is 16 or so, it becomes very hard to make them live somewhere they don't want to be.</p></div>
 
+<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+
 It is one of the questions we hear most in our community, and it usually comes with a lot of pain behind it. *My son hates me and wants to live with his dad. My 14-year-old daughter says she's moving out.* If that is where you are right now, you are not alone, and it does not mean you have failed as a parent.
 
 Here is what the law generally says, why teenagers often want to switch homes, and what actually helps.

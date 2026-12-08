@@ -9,6 +9,8 @@ slug: "regret-affair-not-really"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Cathy had an affair after years of feeling alone in her marriage, and says it showed her what was missing and gave her the strength to leave. It is one person's honest view. Whichever side of an affair you are on, the mix of guilt, relief and grief that can follow is something many people share.</p></div>
 
+<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+
 I had an affair.
 
 I was deceitful, I was awful and I am not proud of my behaviour.

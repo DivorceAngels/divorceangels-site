@@ -9,6 +9,8 @@ slug: "teenagers-chosen-move-live-dad"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">When teenagers choose to live with their other parent, it is often about fewer rules rather than less love. In many places, a teenager's wishes carry real weight, so the most useful thing you can do is stay connected: keep showing up, keep the door open, and get support for yourself. Below, Lauren shares what happened when her 13- and 15-year-old moved to their dad's.</p></div>
 
+<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+
 My marriage ended when my children were in their teenage years.
 
 My son was 13 and my daughter was 15.   Our “parenting plan” was that the children would live with me for the majority of the time.  My ex would have them for dinner one night a week and every other weekend.
