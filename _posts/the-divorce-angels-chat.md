@@ -5,6 +5,7 @@ category: "Emotional"
 cover_image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80&fit=crop"
 excerpt: "Need to talk? Chat privately and for free with Angel, any time of day or night, or join 51,000+ people in our divorce support community."
 slug: "the-divorce-angels-chat"
+hide_cover: true
 ---
 
 <p style="font-size:1.15rem;">If you've landed here, you may be awake at 2am with something you can't say to anyone else. Maybe your friends don't understand, or you aren't ready to tell them yet. You don't have to sit with it alone.</p>

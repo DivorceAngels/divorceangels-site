@@ -236,7 +236,7 @@ ${NAV}
     </div>
   </div>
 </div>
-<img src="${post.cover_img}" alt="${escapeHtml(post.title)}" style="width:100%;max-height:420px;object-fit:cover;display:block;">
+${post.hide_cover ? '' : `<img src="${post.cover_img}" alt="${escapeHtml(post.title)}" style="width:100%;max-height:420px;object-fit:cover;display:block;">`}
 <div class="container">
   <div class="post-body">
     ${htmlContent}
