@@ -1017,5 +1017,5 @@
 # --- Short address for the free divorce chat (Dec 2026) ---
 [[redirects]]
   from = "/chat"
-  to = "/the-divorce-angels-chat/"
+  to = "/the-divorce-angels-chat/?talk=1"
   status = 301

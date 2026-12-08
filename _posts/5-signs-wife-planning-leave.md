@@ -9,7 +9,7 @@ slug: "5-signs-wife-planning-leave"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Looking back, Sam saw five changes in the year before his wife asked for a divorce: a sudden focus on her appearance, weight loss, wanting to travel alone, less intimacy and far less communication. Any one of these can have an innocent explanation. Together, they may be worth an honest conversation, or counselling, before things reach a breaking point.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 As I write this I can't believe how stupid I was! I mean the warning signs were all there but I didn't see them.  Either I was completely unconscious or I was in serious denial.
 

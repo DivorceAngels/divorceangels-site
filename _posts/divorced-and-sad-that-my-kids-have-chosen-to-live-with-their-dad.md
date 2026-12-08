@@ -9,7 +9,7 @@ slug: "divorced-and-sad-that-my-kids-have-chosen-to-live-with-their-dad"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">When your kids choose to live with their other parent, it can feel like rejection, but it is often about wanting fewer rules or an easier routine, not loving you less. Staying a steady, loving presence, without bitterness, keeps the door open. This mom shares how she is learning to cope.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 <!-- wp:paragraph -->
 <p>Going through a divorce is like riding an emotional rollercoaster. It's this crazy storm inside me, tearing apart what used to be a united front. I never saw myself in this mess, but here I am, dealing with the fallout of a decision that flipped my life upside down. And what hurts the most isn't the marriage ending—it's the unexpected twist in my relationship with my kids.</p>

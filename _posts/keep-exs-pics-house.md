@@ -9,7 +9,7 @@ slug: "keep-exs-pics-house"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">There is no rule that says you have to take down family photos after a divorce. For many children, those pictures are part of their story, and removing them can raise more questions than leaving them up. Heather explains why she kept hers, and why it's fine to put them away for a while if you need to.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 It was several Aprils ago when my ex husband moved out of our home. Gone were his belongings and some furniture, and him, but what remained were family and my ex’s pics on the wall, in frame on tables.
 

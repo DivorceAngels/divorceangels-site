@@ -9,7 +9,7 @@ slug: "thriving-after-divorce-how-i-reclaimed-my-life-and-found-joy-again"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Thriving after divorce usually starts small: letting yourself grieve what you lost, then rebuilding routines, interests and friendships that are yours alone. Here is how one woman in her 50s came through her divorce and found joy again.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 <!-- wp:paragraph -->
 <p>When I stood at the edge of my marriage, watching everything I knew unravel, I never imagined that the other side would be filled with strength, clarity, and yes — even joy. Divorce is not just the end of a relationship; it’s the end of a routine, a rhythm, and often an identity. But it’s also the beginning of something new.</p>

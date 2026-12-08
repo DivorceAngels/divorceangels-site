@@ -9,7 +9,7 @@ slug: "dating-in-your-50s-easy-for-men-not-so-much-for-women"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Linda found dating after divorce in her 50s very different for women than for men: in her experience, many men her age wanted younger partners, while women her age were looking for real companionship. She shares what she found, and why she decided not to settle.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 I am a newly divorced single woman over 50. The details of my divorce aren’t really important. We got married, we had kids, we grew apart. We have been divorced for 2 years and although it saddens me that my family has been broken apart, I am happy that my ex and I have have managed to be civil enough to make it okay for the kids.
 

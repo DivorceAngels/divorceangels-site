@@ -9,7 +9,7 @@ slug: "embarrassment-felt-wifes-affair"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">Feeling embarrassed after your spouse's affair is very common, especially for men, even though the affair was not your doing. Greg found that talking about it, first with a therapist and then with family and friends, brought support rather than judgment.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 I discovered my wife cheated on me with her boss after reading text messages on her phone.  Shocked, sad, hurt --  these were all raw emotions I felt burning inside.
 

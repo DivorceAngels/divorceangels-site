@@ -9,7 +9,7 @@ slug: "ex-calls-police"
 
 <div style="background:#EDF4F8;border-left:4px solid #6FAACB;border-radius:8px;padding:18px 22px;margin:0 0 28px;"><p style="margin:0 0 6px;font-weight:600;">In short</p><p style="margin:0;">If your ex calls the police during a separation, officers will respond, and what happens next depends on what they find. Avoiding flashpoints, keeping your lawyer informed and keeping a record of every incident helps protect you and your children. Len shares how repeated calls affected him, and what he wishes he had known.</p></div>
 
-<p><em>Need to talk to someone right now? Our <a href="/the-divorce-angels-chat/">free divorce chat</a> is here for you, day or night.</em></p>
+<p><em>Need to talk to someone right now? Our <a href="/chat">free divorce chat</a> is here for you, day or night.</em></p>
 
 My wife and I were married for 16 years.  We both had great jobs but she was definitely the bread winner of the family.  She had a strong work ethic and worked hard! I did everything I could to support her and her thriving career.   We were married for 16 years with 4 children and I thought we were happy.
 
