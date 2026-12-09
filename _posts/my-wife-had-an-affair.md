@@ -2,7 +2,7 @@
 title: "My Wife Had an Affair: How to Get Through the First Weeks"
 date: "2026-12-09"
 category: "Emotional"
-cover_image: "https://images.unsplash.com/photo-1530071698688-1e4c30e1ea52?w=1200&h=600&q=80&fit=crop&crop=faces"
+cover_image: "https://images.unsplash.com/photo-1686005298427-04fa150f4404?w=1200&q=80&fit=crop"
 excerpt: "Just found out about your wife's affair? What you may be feeling, what not to do yet, and how to get through the first weeks without making it worse."
 slug: "my-wife-had-an-affair"
 ---
