@@ -38,6 +38,7 @@ Greg, 47
 
 <h3>Related stories</h3>
 <ul>
+<li><a href="/my-wife-had-an-affair/">My Wife Had an Affair: How to Get Through the First Weeks</a></li>
 <li><a href="/regret-affair-not-really/">Do I regret having an affair? Not really.</a></li>
 <li><a href="/5-signs-wife-planning-leave/">5 signs your wife is planning to leave you!</a></li>
 <li><a href="/was-this-the-beginning-of-an-emotional-affair-nudies-and-late-night-texting-how-it-almost-ended-my-marriage/">Was this the beginning of an Emotional Affair? Nudies and late night texting....how it almost ended my marriage.</a></li>
